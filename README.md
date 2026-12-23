@@ -1,5 +1,7 @@
 # Jogo do Número Secreto
 
+**[Jogar online](https://nayaractezza.github.io/jogo-numero-secreto/)**
+
 Jogo de adivinhação no navegador: descubra o número secreto entre 1 e 10. Fiz este projeto para praticar lógica de programação e funções em JavaScript.
 
 <img src="img/ia.png" alt="Ilustração usada na tela do jogo" width="300">
