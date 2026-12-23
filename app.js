@@ -18,7 +18,7 @@ function exibirMensagemTela(tag, texto) {
 }
 
 exibirMensagemTela('h1', 'Jogo do número secreto'); 
-exibirMensagemTela('p', 'Tente adivinhar o número secreto entre 0 e 10'); 
+exibirMensagemTela('p', 'Tente adivinhar o número secreto entre 1 e 10'); 
 
 //funcao sem parametro, com retorno
 function gerarNumeroAleatorio() {
@@ -79,5 +79,5 @@ function reiniciarJogo() {
 
 function exibirMensagemInicial(){
     exibirMensagemTela('h1', 'Jogo do número secreto');
-    exibirMensagemTela('p', 'Tente adivinhar o número secreto entre 0 e 10');
+    exibirMensagemTela('p', 'Tente adivinhar o número secreto entre 1 e 10');
 }
